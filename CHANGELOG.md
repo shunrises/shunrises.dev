@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [v3.4.0](https://github.com/shunrises/shunrises.dev/releases/tag/v3.4.0) | 2026-12-31
+
+### Features
+- highlight fandom projects and update resume [d3133d0](https://github.com/shunrises/shunrises.dev/commit/d3133d0)
+### Other
+- Merge pull request #2 from shunrises/feat/resume-creativemut [c7ed7f4](https://github.com/shunrises/shunrises.dev/commit/c7ed7f4)
+
 ## [v3.3.0](https://github.com/shunrises/shunrises.dev/releases/tag/v3.3.0) | 2026-11-15
 
 ### Features
