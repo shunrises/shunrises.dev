@@ -48,7 +48,8 @@ import profileImg from "@/assets/profile.png";
                     ))
             }
         </div>
-        <RevealText text={site_config.introduction.description} className="text-base leading-relaxed text-secondary-foreground/80 py-6" client:load />
+        <p class="pt-6 text-lg font-medium">Building for fandoms, as a fan.</p>
+        <RevealText text={site_config.introduction.description} className="text-base leading-relaxed text-secondary-foreground/80 pt-2 pb-6" client:load />
         <div class="flex gap-3">
             {
                 site_config.introduction.ctaItems &&

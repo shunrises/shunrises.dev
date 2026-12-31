@@ -18,15 +18,9 @@ export function getStaticPaths() {
 
 const { item } = Astro.props;
 
-const allItems = portfolio_config.sort((a, b) => {
-    const dateA = parse(a.data.date, "dd-MM-yyyy", new Date());
-    const dateB = parse(b.data.date, "dd-MM-yyyy", new Date());
-    return dateB.getTime() - dateA.getTime();
-});
-
-const currentIndex = allItems.findIndex((i) => i.id === item.id);
-const prev = currentIndex > 0 ? allItems[currentIndex - 1] : null;
-const next = currentIndex < allItems.length - 1 ? allItems[currentIndex + 1] : null;
+const currentIndex = portfolio_config.findIndex((i) => i.id === item.id);
+const prev = currentIndex > 0 ? portfolio_config[currentIndex - 1] : null;
+const next = currentIndex < portfolio_config.length - 1 ? portfolio_config[currentIndex + 1] : null;
 
 const pubDate = parse(item.data.date, "dd-MM-yyyy", new Date());
 

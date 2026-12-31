@@ -1,7 +1,7 @@
 {
   "name": "Siyoon Lee",
   "profession": "Product Engineer",
-  "summary": "문제를 구조화해 제품 우선순위를 설계하고, 제한된 리소스에서 실행 가능한 해법으로 연결하는 프로덕트 엔지니어입니다. 사용자 반응 데이터(PostHog, 커뮤니티 피드백)를 기반으로 개선 루프를 운영하며, K-POP 굿즈 거래 서비스에서 기획·개발·배포·운영·마케팅을 주도해 6개월 동안 최소 비용으로 30,000명의 사용자를 확보했습니다.",
+  "summary": "K-pop 팬들이 굿즈를 교환하고 취향을 나누는 서비스를 만들어 온 프로덕트 엔지니어입니다. 최애마켓에서는 기획과 개발, 마케팅을 주도해 6개월 만에 사용자 3만 명을 모았습니다. 2022년부터 덕틸리티를 운영하며 팬들의 피드백을 바탕으로 기능을 개선하고 있습니다.",
   "email": "shunrises@gmail.com",
   "phone": "",
   "location": {
@@ -36,14 +36,14 @@
       "location": "Seoul, South Korea",
       "startDate": "2026-08-10",
       "endDate": "Present",
-      "responsibility": "팬덤 기반 플랫폼 사업에서 팬의 행동을 기준으로 기능과 실험을 제안하고, 티켓 예매, 오프라인 현장 서비스, 운영자 도구, 통합 로그인 등 플랫폼 전반의 서비스를 백엔드부터 프론트엔드까지 개발합니다.",
+      "responsibility": "팬덤 플랫폼의 프론트엔드와 백엔드 기능을 개발합니다. 팬들이 서비스를 이용하는 모습을 바탕으로 개선 아이디어를 제안합니다. 개인 개발 과정에서는 Orca로 여러 AI 에이전트에 구현과 검토 작업을 나눠 맡기는 방식을 실험합니다.",
       "highlights": [],
       "technologies": ["Quarkus", ".NET", "React Router", "Oracle", "Keycloak", "Kubernetes"]
     },
     {
       "organization": "한국음식물처리기협동조합",
       "position": "소프트웨어 엔지니어",
-      "employmentType": "Contract",
+      "employmentType": "Full-time",
       "location": "Remote",
       "startDate": "2024-06-01",
       "endDate": "2025-03-01",
@@ -107,7 +107,8 @@
       "degree": "Bachelor of Engineering",
       "fieldOfStudy": "Computer Engineering",
       "startDate": "2020-03-01",
-      "endDate": "Present",
+      "endDate": "2027-08-01",
+      "expected": true,
       "grade": "",
       "coursework": ["GDSC Hongik University Flutter Core Member (Mentor), 2022"]
     }
@@ -119,17 +120,17 @@
     },
     {
       "name": "Frameworks",
-      "tags": ["Flutter", "Ruby on Rails", "Next.js"]
+      "tags": ["Flutter", "Ruby on Rails", "Next.js", "React Router", "Quarkus", ".NET"]
     },
     {
       "name": "Tools",
-      "tags": ["Firebase", "AWS S3", "PostHog", "Supabase", "Git/GitHub"]
+      "tags": ["Firebase", "AWS S3", "PostHog", "Supabase", "Git/GitHub", "Oracle", "Keycloak", "Kubernetes", "Orca (AI agent orchestration)"]
     }
   ],
   "projects": [
     {
-      "name": "덕틸리티 (K-POP 아이돌 취향표 이미지 생성기)",
-      "description": "K-POP 팬덤 사용자를 위한 취향표 이미지 생성 서비스. 2022년부터 운영하며 기능 출시-피드백 반영 사이클을 지속 운영.",
+      "name": "덕틸리티 (Ducktility)",
+      "description": "2022년 8월부터 K-pop 팬들이 좋아하는 멤버와 취향을 이미지로 만들어 공유하는 서비스를 혼자 개발하고 운영하고 있습니다.",
       "url": "https://ducktility.studio",
       "highlights": [
         "기능 출시 10일 내 X에서 노출 463만, 참여 65만, 링크 클릭 14만 기록",
@@ -139,8 +140,8 @@
       "technologies": ["Next.js", "Supabase", "TypeScript"]
     },
     {
-      "name": "최애마켓",
-      "description": "K-POP 굿즈 양도·교환 과정의 불편을 해결하기 위해 기획·개발·마케팅을 주도한 사내 사이드 프로젝트.",
+      "name": "최애마켓 (Choiae Market)",
+      "description": "2021년 7월부터 2022년 1월까지 팬들이 K-pop 굿즈를 사고팔거나 교환하는 사내 사이드 프로젝트에서 기획·개발·마케팅을 주도했습니다.",
       "url": "",
       "highlights": [
         "Flutter + Ruby on Rails로 저비용 MVP를 빠르게 출시하고 최소 기능부터 검증",

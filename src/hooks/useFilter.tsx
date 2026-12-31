@@ -9,6 +9,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { cn } from "@/lib/utils";
 import type { blogCategoryType, portfolioCategoryType } from "@/lib/types";
 
+type SortOrder = "asc" | "desc" | null;
 type FilterType = "blog" | "portfolio";
 
 interface FilterItem<T extends FilterType> {
@@ -29,10 +30,10 @@ interface FilterResult<T extends FilterType> {
   filteredAndSortedItems: FilterItem<T>[];
   category: CategoryFilterType | null;
   selectedTags: string[];
-  sortOrder: "asc" | "desc";
+  sortOrder: SortOrder;
   setCategory: React.Dispatch<React.SetStateAction<CategoryFilterType | null>>;
   setSelectedTags: React.Dispatch<React.SetStateAction<string[]>>;
-  setSortOrder: React.Dispatch<React.SetStateAction<"asc" | "desc">>;
+  setSortOrder: React.Dispatch<React.SetStateAction<SortOrder>>;
   handleReset: () => void;
   isFilterActive: boolean;
   allCategories: CategoryFilterType[];
@@ -58,7 +59,8 @@ function getItemCategory<T extends FilterType>(item: FilterItem<T>): string {
 export function useFilter<T extends FilterType>(items: FilterItem<T>[], type: FilterType = "blog"): FilterResult<T> {
   const [category, setCategory] = React.useState<CategoryFilterType | null>(null);
   const [selectedTags, setSelectedTags] = React.useState<string[]>([]);
-  const [sortOrder, setSortOrder] = React.useState<"asc" | "desc">("desc");
+  const defaultSort = type === "portfolio" ? null : "desc";
+  const [sortOrder, setSortOrder] = React.useState<SortOrder>(defaultSort);
   const [filterOpen, setFilterOpen] = React.useState(false);
 
   const allCategories = type === "blog" ? BLOG_CATEGORIES : PORTFOLIO_CATEGORIES;
@@ -76,7 +78,7 @@ export function useFilter<T extends FilterType>(items: FilterItem<T>[], type: Fi
     return Array.from(tagSet).sort();
   }, [items]);
 
-  const isFilterActive = category !== null || selectedTags.length > 0;
+  const isFilterActive = category !== null || selectedTags.length > 0 || sortOrder !== defaultSort;
 
   const filteredAndSortedItems = React.useMemo(() => {
     if (!items || !Array.isArray(items)) {
@@ -95,6 +97,8 @@ export function useFilter<T extends FilterType>(items: FilterItem<T>[], type: Fi
       });
     }
 
+    if (sortOrder === null) return result;
+
     result.sort((a, b) => {
       const dateA = parse(a.data.date, "dd-MM-yyyy", new Date());
       const dateB = parse(b.data.date, "dd-MM-yyyy", new Date());
@@ -107,7 +111,7 @@ export function useFilter<T extends FilterType>(items: FilterItem<T>[], type: Fi
   const handleReset = () => {
     setCategory(null);
     setSelectedTags([]);
-    setSortOrder("desc");
+    setSortOrder(defaultSort);
   };
 
   const handleCategoryChange = (cat: CategoryFilterType) => {

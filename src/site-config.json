@@ -44,7 +44,7 @@
       { "type": "github", "url": "https://github.com/shunrises" },
       { "type": "twitter", "url": "https://twitter.com/DevShunrises" }
     ],
-    "description": "문제 발견부터 기획, 개발, 배포, 운영까지 전 과정을 경험하고 싶은 프로덕트 엔지니어입니다. 작은 아이디어가 실제 사용자의 경험이 되는 과정에 관심이 있으며, 더 나은 제품을 만들기 위한 고민과 배움을 이어가고 있습니다.",
+    "description": "K-pop 팬으로서 겪은 불편을 직접 만든 제품으로 풀어가는 이시윤입니다. 팬들이 어떤 상황에서 이 기능을 쓰고, 어디에서 불편을 느낄지 생각하며 개발합니다. 지금은 엔터테크 분야에서 팬덤 플랫폼을 만들고 있습니다.",
     "ctaItems": [{ "label": "Resume", "url": "/resume", "variant": "default" }],
     "support": {
       "label": "Sponsor",
