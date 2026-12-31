@@ -135,7 +135,7 @@ const locationStr = `${resume.location.city}, ${resume.location.state}`;
                                     <span class="mx-2">·</span>
                                     <span class="inline-flex items-center gap-1">
                                         <RiCalendar2Line className="size-3.5" />
-                                        {formatDate(edu.startDate)} - {formatDate(edu.endDate)}
+                                        {formatDate(edu.startDate)} - {formatDate(edu.endDate)}{edu.expected && " (Expected)"}
                                     </span>
                                 </p>
                             </div>
